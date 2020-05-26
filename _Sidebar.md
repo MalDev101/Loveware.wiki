@@ -1,0 +1,1 @@
+![Loveware](https://github.com/TheG0df2ther/Loveware/blob/master/Extras/SideBar.png)
