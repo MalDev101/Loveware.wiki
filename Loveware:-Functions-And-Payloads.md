@@ -24,5 +24,8 @@ https://github.com/TheG0df2ther/Loveware/issues/1
 # P1
 *Disable protection*
 
-First we need to be safe. Loveware will disable taskmaneger, windows defender, the firewall....
-Because some antiviruses detect malware by how it behaves, and a software that sends email to all you contacts is not welcome I guess.
+First we need to be safe. Loveware will disable taskmanager, windows defender, the firewall....
+Because some antivirus software can detect malware by how it behaves, and a software that sends email to all you contacts is not welcome (I guess), Loveware will try to delete some antivirus software.
+
+# P2
+*
